@@ -10,4 +10,4 @@ Ferramentas Inegociáveis: O papel universal do SQL e a flexibilidade do Python 
 Roadmap de 6 Meses: Um plano de ação sugerido para desenvolver lógica, manipulação de dados e primeiros modelos de ML (p. 14).
 Soft Skills: Os 4 pontos de virada essenciais, incluindo hábito de leitura e resiliência (p. 13).
 Estratégia de Portfólio: Dicas para resolver problemas reais e evitar clichês como o dataset Titanic (p. 12).
-📥 Clique aqui para baixar o PDF completo
+📥 Clique aqui para baixar o PDF completo https://github.com/jbm687606/Jo-o-Programa/blob/main/2026_Data_Career_Roadmap.pdf
